@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для моей любимой 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card" id="quiz-container">
+        <div class="hearts-loader" id="heart-icon">❤️✨❤️</div>
+        <h1 id="question-text">Привет, Нозишка! У меня есть для тебя пару вопросов... Готова?</h1>
+        <div class="buttons" id="btn-container">
+            <button class="btn" onclick="startQuiz()">Да, конечно! 🥰</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="error-overlay">
+        <div class="card error-card">
+            <div class="hearts-loader">🙈❌🙈</div>
+            <h2>Упс! Ответ неверный...</h2>
+            <p>Попробуй еще раз, ты точно справишься! 😘</p>
+            <button class="btn btn-reset" onclick="resetQuiz()">Попробовать еще раз 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* Общие настройки для всего экрана */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Красивая карточка по центру */
+.card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    transition: all 0.3s ease;
+}
+
+/* Смайлики/сердечки сверху */
+.hearts-loader {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    color: #ff477e;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+/* Контейнер для кнопок */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+}
+
+/* Стили для кнопок-вариантов */
+.btn {
+    background: #ff7096;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(255, 112, 150, 0.3);
+}
+
+.btn:hover {
+    background: #ff477e;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+/* Классы для подсветки ответов */
+.btn.correct {
+    background-color: #2ec4b6 !important; /* Зеленый */
+    box-shadow: 0 4px 15px rgba(46, 196, 182, 0.4);
+}
+
+.btn.wrong {
+    background-color: #e63946 !important; /* Красный */
+    box-shadow: 0 4px 15px rgba(230, 57, 70, 0.4);
+}
+
+/* Позиционирование кнопок, которые будут улетать на 5-м вопросе */
+.btn.runaway {
+    position: absolute;
+    transition: all 0.1s ease;
+    z-index: 10;
+    white-space: nowrap;
+}
+
+/* Стили для всплывающего окна ошибки */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.error-card {
+    animation: popUp 0.3s ease-out;
+}
+
+.btn-reset {
+    background: #4a4e69 !important;
+    margin-top: 15px;
+}
+
+/* Анимации */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes popUp {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
